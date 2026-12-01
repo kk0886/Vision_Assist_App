@@ -1,0 +1,6 @@
+# Versions used in the desktop ONNX experiments (Python 3.11)
+numpy==2.4.6
+opencv-python==5.0.0.93
+Pillow==12.3.0
+onnxruntime==1.31.0
+# Training installed separately: ultralytics==8.4.176, torch==2.11.0 (CUDA 12.8 build used locally)

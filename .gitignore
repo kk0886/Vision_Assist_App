@@ -1,0 +1,44 @@
+# Local Android/Gradle environment, generated packages and credentials
+**/.gradle/
+**/build/
+**/local.properties
+**/.idea/
+*.iml
+*.apk
+*.aab
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+.env
+.env.*
+**/credentials.json
+**/secrets.json
+# Model weights/data are intentionally not distributed in this repository
+*.onnx
+*.pt
+*.pth
+*.safetensors
+*.ts
+android/app/src/main/assets/sample.jpg
+models/local/
+data/
+datasets/
+runs/
+outputs/
+**/audit_exports/
+*.zip
+*.mp4
+*.mov
+*.MOV
+# Python and generated experiment state
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/
+**/.cache/
+**/Ultralytics/
+**/.yolo/
+*.cache
+*.log

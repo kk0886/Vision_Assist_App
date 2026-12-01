@@ -1,0 +1,18 @@
+[
+  {
+    "arm": "D0",
+    "n": 42,
+    "any_match": 26,
+    "class_match": 26,
+    "boxes": 79,
+    "mean_ms": 88.48343750003096
+  },
+  {
+    "arm": "D2",
+    "n": 42,
+    "any_match": 27,
+    "class_match": 26,
+    "boxes": 81,
+    "mean_ms": 90.27638750001188
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "n": 527,
+  "A": {
+    "mean_image_iou": 0.7726790296749843,
+    "micro_iou": 0.7517745784377146,
+    "pixel_precision": 0.9323575176853827,
+    "pixel_recall": 0.7951426112967112,
+    "mean_boundary_f1": 0.5437368151151007,
+    "thin_ridge_recall": 0.04291630962582119,
+    "empty_predictions": 43,
+    "iou_below_half": 70
+  },
+  "B": {
+    "mean_image_iou": 0.7842626649486893,
+    "micro_iou": 0.7731445035570811,
+    "pixel_precision": 0.9186783150527075,
+    "pixel_recall": 0.8299451063298611,
+    "mean_boundary_f1": 0.5296176831095302,
+    "thin_ridge_recall": 0.1120394173093402,
+    "empty_predictions": 22,
+    "iou_below_half": 65
+  }
+}

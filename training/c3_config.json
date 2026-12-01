@@ -1,0 +1,8 @@
+{
+  "epochs": 3, "imgsz": 416, "batch": 8, "workers": 0, "amp": false,
+  "seed": 42, "deterministic": true, "optimizer": "AdamW", "lr0": 0.0002,
+  "lrf": 0.5, "warmup_epochs": 0.0, "freeze": 10, "mask_ratio": 4,
+  "overlap_mask": true, "mosaic": 0.0, "mixup": 0.0, "copy_paste": 0.0,
+  "translate": 0.05, "scale": 0.15, "hsv_s": 0.35, "hsv_v": 0.25,
+  "cache": false, "plots": false, "save": true, "patience": 100, "exist_ok": false
+}

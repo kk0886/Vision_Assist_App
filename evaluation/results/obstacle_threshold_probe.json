@@ -1,0 +1,58 @@
+[
+  {
+    "conf": 0.25,
+    "nms": 0.7,
+    "images": 16,
+    "any_match": 26,
+    "class_match": 26,
+    "total_image_detections": 79
+  },
+  {
+    "conf": 0.2,
+    "nms": 0.7,
+    "images": 16,
+    "any_match": 27,
+    "class_match": 27,
+    "total_image_detections": 95
+  },
+  {
+    "conf": 0.15,
+    "nms": 0.7,
+    "images": 16,
+    "any_match": 28,
+    "class_match": 28,
+    "total_image_detections": 118
+  },
+  {
+    "conf": 0.1,
+    "nms": 0.7,
+    "images": 16,
+    "any_match": 30,
+    "class_match": 29,
+    "total_image_detections": 167
+  },
+  {
+    "conf": 0.05,
+    "nms": 0.7,
+    "images": 16,
+    "any_match": 35,
+    "class_match": 32,
+    "total_image_detections": 288
+  },
+  {
+    "conf": 0.25,
+    "nms": 0.5,
+    "images": 16,
+    "any_match": 26,
+    "class_match": 26,
+    "total_image_detections": 74
+  },
+  {
+    "conf": 0.15,
+    "nms": 0.5,
+    "images": 16,
+    "any_match": 28,
+    "class_match": 28,
+    "total_image_detections": 102
+  }
+]

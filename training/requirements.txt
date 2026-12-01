@@ -1,0 +1,2 @@
+ultralytics==8.4.176
+# Install the PyTorch build matching your hardware before installing this file.

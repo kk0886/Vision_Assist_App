@@ -1,0 +1,67 @@
+{
+  "categories": [
+    {
+      "category": "光滑及反光地面",
+      "n": 1,
+      "visual_groups": 1,
+      "negative": 0,
+      "hard": 0,
+      "hard_groups": 0
+    },
+    {
+      "category": "其他非地面物体",
+      "n": 3,
+      "visual_groups": 3,
+      "negative": 3,
+      "hard": 0,
+      "hard_groups": 0
+    },
+    {
+      "category": "含有真实盲道的图片",
+      "n": 83,
+      "visual_groups": 25,
+      "negative": 0,
+      "hard": 0,
+      "hard_groups": 0
+    },
+    {
+      "category": "无法确定的图片",
+      "n": 5,
+      "visual_groups": 2,
+      "negative": 0,
+      "hard": 0,
+      "hard_groups": 0
+    },
+    {
+      "category": "普通地砖",
+      "n": 45,
+      "visual_groups": 10,
+      "negative": 26,
+      "hard": 22,
+      "hard_groups": 4
+    },
+    {
+      "category": "普通室外路面",
+      "n": 33,
+      "visual_groups": 17,
+      "negative": 15,
+      "hard": 4,
+      "hard_groups": 4
+    },
+    {
+      "category": "线缆及栏杆",
+      "n": 4,
+      "visual_groups": 3,
+      "negative": 4,
+      "hard": 2,
+      "hard_groups": 1
+    }
+  ],
+  "truth": {
+    "absent": 48,
+    "uncertain": 54,
+    "present": 72
+  },
+  "groups": 60,
+  "hard": 28
+}

@@ -1,0 +1,9 @@
+{
+  "n": 42,
+  "any_match": 24,
+  "class_match": 24,
+  "supported_n": 29,
+  "supported_match": 24,
+  "mean_ms": 89.47083124991195,
+  "total_detections": 76
+}

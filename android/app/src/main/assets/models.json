@@ -1,0 +1,34 @@
+{
+  "objects": {
+    "check_one2many": true,
+    "width": 384,
+    "asset": "objects.onnx",
+    "height": 640,
+    "labels_zh": [
+      "行人",
+      "自行车",
+      "摩托车",
+      "汽车",
+      "公交车",
+      "货车",
+      "交通锥",
+      "路桩",
+      "纸箱",
+      "包",
+      "垃圾桶",
+      "椅子",
+      "狗",
+      "轮椅"
+    ],
+    "sha256": "ec40ca420e0f2004aed09cd81650e7a8023d0124a02cbef4abd357abffa74805"
+  },
+  "tactile": {
+    "width": 416,
+    "labels_zh": [
+      "盲道"
+    ],
+    "height": 416,
+    "sha256": "266d9190277d8dda4b1c971a4b9f22ef01fa946425e4e57e1696334ae76db8e1",
+    "asset": "a_control.onnx"
+  }
+}
